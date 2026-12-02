@@ -1,0 +1,4 @@
+
+# Generated NES assembly and ROM outputs
+*.asm
+*.nes
